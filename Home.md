@@ -1,3 +1,4 @@
+```
            DANILO @danilocorrea -> Deploy
 20h16 CARLOS @carlosocarvalho -> Elastic Search
 21h01 godoy @firstsolutions -> orcar projetos
@@ -20,4 +21,4 @@
            gaigalas -> entidades
            eillem -> controle de acesso api
            danielle -> danielle.cmts1@gmail.com -> PuPHPet
-           
+```
